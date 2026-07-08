@@ -1,0 +1,6 @@
+pynput>=1.7.6
+mss>=9.0.1
+uiautomation>=2.0.20
+psutil>=5.9.8
+pywin32>=306
+Pillow>=10.0.0

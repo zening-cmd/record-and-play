@@ -1,0 +1,29 @@
+# Recordings (user data)
+recordings/
+*/recordings/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# PyInstaller build output
+build/
+dist/
+*.manifest
+
+# Node
+node_modules/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Sample/scratch outputs
+analysis.json
+*.log
